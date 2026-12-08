@@ -335,7 +335,7 @@
           html += '<div class="date-group"><div class="date-venue-row"><div class="date-badge">' + esc(label) + '</div>';
           if (ev.venue) { html += '<a class="venue-tag" href="https://www.google.com/maps/search/' + encodeURIComponent(venueQuery(ev.venue)) + '" target="_blank" rel="noopener"><span class="pin">📍</span> ' + esc(ev.venue) + '</a>'; }
           html += '</div>';
-          if (st) { html += '<div class="gather-time">📢 Kokoontuminen klo ' + minusMinutes(+st[1], +(st[2] || 0), otherGatherMinutes(ev.venue)) + '</div>'; }
+          if (ev.gather || st) { html += '<div class="gather-time">📢 Kokoontuminen klo ' + (ev.gather ? esc(ev.gather.replace('.', ':')) : minusMinutes(+st[1], +(st[2] || 0), otherGatherMinutes(ev.venue))) + '</div>'; }
           var note = []; if (ev.name !== type) { note.push(ev.name); } if (klo && !parsed.timed) { note.push(klo); } else if (!klo) { note.push('kellonaika tarkentuu'); }
           note = note.concat(parsed.notes);
           if (note.length) { html += '<div class="rest-note">\u2139\uFE0F ' + esc(note.join(' · ')) + '</div>'; }

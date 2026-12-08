@@ -53,7 +53,7 @@
       ev.teams.forEach(function (t) {
         if (t.players.indexOf(name) >= 0) {
           var tm = /klo\s*(\d{1,2})(?:[.:](\d{2}))?\s*[\u2013-]\s*(\d{1,2})(?:[.:](\d{2}))?/.exec(t.time || ev.date);
-          rows.push({sort: lastDate(ev.date), day: lastDate(ev.date), span: tm ? [+tm[1], +(tm[2] || 0), +tm[3], +(tm[4] || 0)] : null, date: ev.date + (t.time ? ' ' + t.time : ''), name: ev.name, venue: ev.venue, detail: t.name + (t.info ? ' \u2013 ' + t.info : '')});
+          rows.push({sort: lastDate(ev.date), day: lastDate(ev.date), span: tm ? [+tm[1], +(tm[2] || 0), +tm[3], +(tm[4] || 0)] : null, date: ev.date + (t.time ? ' ' + t.time : ''), name: ev.name, venue: ev.venue, gather: ev.gather, detail: t.name + (t.info ? ' \u2013 ' + t.info : '')});
         }
       });
     });
@@ -89,7 +89,7 @@
       } else if (r.span) {
         var s0 = new Date(r.day.getFullYear(), r.day.getMonth(), r.day.getDate(), r.span[0], r.span[1]);
         var e0 = new Date(r.day.getFullYear(), r.day.getMonth(), r.day.getDate(), r.span[2], r.span[3]);
-        var st = new Date(s0.getTime() - gatherMinutes(r.venue) * 60000);
+        var gp = r.gather ? r.gather.split(/[.:]/) : null; var st = gp ? new Date(r.day.getFullYear(), r.day.getMonth(), r.day.getDate(), +gp[0], +gp[1]) : new Date(s0.getTime() - gatherMinutes(r.venue) * 60000);
         desc.push('Kokoontuminen klo ' + gatherStr(st), '', r.detail);
         lines.push('BEGIN:VEVENT','DTSTART:' + toICS(st),'DTEND:' + toICS(e0));
       } else {
