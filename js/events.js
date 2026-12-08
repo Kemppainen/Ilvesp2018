@@ -41,7 +41,7 @@
       {name: 'Ilves Keltavihreä (P9 taso 1)', us: 'Ilves/Keltavihreä', time: 'klo 11.50–14.10', info: '11.50 Ilves/Keltavihreä – YIlves (k2) · 12.34 Ilves/Keltavihreä – TPV/Punainen (k2) · 13.18 Ilves – Ilves/Keltavihreä (k1) · 13.50 YIlves/sininen – Ilves/Keltavihreä (k1)', players: ['An-nur Aminu','Eeli Saunamäki','Elias Nieminen','Emil Paloniemi','Jamiel Akalazu','Lukas Bassina','Mikke Laaksonen','Oliver Mäkiranta']},
       {name: 'Ilves Keltainen (P9 taso 2)', us: 'Ilves Keltainen', time: 'klo 11.50–14.10', info: '11.50 Ilves Keltainen – YIlves/punainen (k4) · 12.34 Ilves Keltainen – TPV/Valkoinen (k4) · 13.18 Ilves Keltainen – PJK/sininen (k3) · 13.50 YIlves/valkoinen – Ilves Keltainen (k3)', players: ['Eeli Hurske','Eliel Vaine','Leevi Demin','Lukas Riponiemi','Milo Hermans','Onni Muranen','Pauli Ahonen','Roger Wolanen']}
     ]},
-    {date: 'la 12.12.2026', name: '8v8 -harjoitusottelut', gather: '16.00', teams: [
+    {date: 'la 12.12.2026', name: '8v8 -harjoitusottelut', venue: 'Kauppi 1', gather: '16.00', teams: [
       {name: 'Ilves P9', time: 'klo 16.35–18.00', info: '16.35 Ilves P9 – Ilves P10/1 B (k2) · 17.05 Ilves P9 – Ilves P10/1 A (k2) · 17.35 LeKi – Ilves P9 (k2)', players: ['Henrik Fischer','Jasper Havia','Lemmy Pitkänen','Leo Mayomi','Noel Lamminen','Nooa Kemppainen','Patrick Kyllönen','Thomas Tienvieri','Veikko Aaltonen','Venni Tauriainen','Verneri Vatanen','Vilho Keisu']}
     ]}
   ];
